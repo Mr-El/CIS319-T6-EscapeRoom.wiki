@@ -1,0 +1,1 @@
+- Every part of the room is linked through multiple seperate java files. For example, ChemistryRoom is linked to ChemistryTeachersTable and ChemistryDoor.
